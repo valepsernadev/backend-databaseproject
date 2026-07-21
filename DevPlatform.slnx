@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DevPlatform.Api/DevPlatform.Api.csproj" />
+    <Project Path="src/DevPlatform.Core/DevPlatform.Core.csproj" />
+    <Project Path="src/DevPlatform.Infrastructure/DevPlatform.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DevPlatform.Core.Tests/DevPlatform.Core.Tests.csproj" />
+    <Project Path="tests/DevPlatform.Infrastructure.Tests/DevPlatform.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
